@@ -1,8 +1,10 @@
-<p align="center"><img src="assets/banner.png" alt="FixRelay — Broken automation? We fix it, finish it, and hand it back running." width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="JisrFlow — Broken automation? We bridge it back to flow." width="100%"></p>
 
-# FixRelay
+# JisrFlow
 
-**Automation rescue, personally accountable.** FixRelay diagnoses, repairs, and completes broken or half-built automations — n8n, Make, Zapier, WhatsApp booking/reminder systems, and CRM lead sync — then hands them back running, tested, and documented.
+**Broken automation? We bridge it back to flow.**
+
+Automation rescue and systems — JisrFlow diagnoses, repairs, and completes broken or half-built n8n / Make / Zapier / API workflows, then hands them back running.
 
 We work AI-assisted, with a named human responsible for review, testing, and delivery on every job.
 
@@ -22,11 +24,15 @@ We work AI-assisted, with a named human responsible for review, testing, and del
 | **Finish** | Complete a partial build to an acceptance checklist | $299–699 |
 | **Takeover** | Inventory, docs, hardening, monthly monitoring | $799+ |
 
+## Systems we work on
+
+n8n · Make · Zapier · REST APIs & webhooks · WhatsApp & messaging automations · CRM syncs · booking and reminder systems
+
 ## Proof of work
 
 Before/after rescue demos with broken + fixed workflows, tested logic, and honest READMEs (synthetic data, no client data):
 
-**[fixrelay-portfolio](https://github.com/fixrelay/fixrelay-portfolio)** — WhatsApp booking reminders hardened against duplicates · CRM lead sync with retry + dead-letter · Arabic WhatsApp FAQ with human handoff.
+**[jisrflow-portfolio](https://github.com/jisrflow/jisrflow-portfolio)** — WhatsApp booking reminders hardened against duplicates · CRM lead sync with retry + dead-letter · Arabic WhatsApp FAQ with human handoff.
 
 ## How we work
 
@@ -38,4 +44,4 @@ Before/after rescue demos with broken + fixed workflows, tested logic, and hones
 
 ## Contact
 
-Open an issue on the portfolio repo, or reach us through the channels listed on this profile. Tell us what broke, what it costs you when it breaks, and what "fixed" looks like — we reply with a scoped quote, not a sales call.
+Open an issue on the portfolio repo, or reach us through the channels listed on this profile. Tell us what broke — we will bridge it back to flow.
