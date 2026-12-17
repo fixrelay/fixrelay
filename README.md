@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="JisrFlow — Broken automation? We bridge it back to flow." width="100%"></p>
+<p align="center"><img src="assets/banner.png?v=2" alt="JisrFlow — Broken automation? We bridge it back to flow." width="100%"></p>
 
 # JisrFlow
 
