@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/jisrflow/jisrflow/main/assets/banner.png?v=2" alt="JisrFlow — Broken automation? We bridge it back to flow." width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/jisrflow/jisrflow/main/assets/banner.svg?v=3" alt="JisrFlow — Broken automation? Back to flow." width="100%"></p>
 
 # JisrFlow
 
@@ -44,4 +44,7 @@ Before/after rescue demos with broken + fixed workflows, tested logic, and hones
 
 ## Contact
 
-Open an issue on the portfolio repo, or reach us through the channels listed on this profile. Tell us what broke — we will bridge it back to flow.
+- **Email:** [hust1331t@gmail.com](mailto:hust1331t@gmail.com) — tell us what broke, and we will reply with next steps.
+- **Facebook:** [facebook.com/jisrflow](https://www.facebook.com/jisrflow/)
+- **dev.to:** [dev.to/jisrflow](https://dev.to/jisrflow)
+- Or open an issue on the [portfolio repo](https://github.com/jisrflow/jisrflow-portfolio).
