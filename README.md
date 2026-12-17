@@ -1,0 +1,41 @@
+<p align="center"><img src="assets/banner.png" alt="FixRelay — Broken automation? We fix it, finish it, and hand it back running." width="100%"></p>
+
+# FixRelay
+
+**Automation rescue, personally accountable.** FixRelay diagnoses, repairs, and completes broken or half-built automations — n8n, Make, Zapier, WhatsApp booking/reminder systems, and CRM lead sync — then hands them back running, tested, and documented.
+
+We work AI-assisted, with a named human responsible for review, testing, and delivery on every job.
+
+## What we fix
+
+- **Silent failures** — workflows that stop without telling anyone. We add failure alerts, retries, and dead-letter handling so nothing drops quietly.
+- **Duplicates** — double reminders, double CRM entries, double charges. We add idempotency keys and dedupe guards.
+- **Half-built systems** — a previous freelancer disappeared mid-build. We finish to a written acceptance checklist.
+- **Inherited automations** — no docs, no owner, nobody dares touch it. We inventory, document, harden, and monitor.
+
+## Services
+
+| Service | Scope | Starting at |
+|---|---|---|
+| **Audit** | Root-cause report + fixed-price repair plan | $49–79 |
+| **Fix** | One workflow, one fault: repaired, hardened, tested | $99–249 |
+| **Finish** | Complete a partial build to an acceptance checklist | $299–699 |
+| **Takeover** | Inventory, docs, hardening, monthly monitoring | $799+ |
+
+## Proof of work
+
+Before/after rescue demos with broken + fixed workflows, tested logic, and honest READMEs (synthetic data, no client data):
+
+**[fixrelay-portfolio](https://github.com/fixrelay/fixrelay-portfolio)** — WhatsApp booking reminders hardened against duplicates · CRM lead sync with retry + dead-letter · Arabic WhatsApp FAQ with human handoff.
+
+## How we work
+
+1. **Scope in writing** — fixed price, acceptance test, and timeline before any access.
+2. **Least-privilege access** — collaborator invites and revocable API keys only; never master passwords.
+3. **Backup before change** — your working system stays working.
+4. **Tested delivery** — failing executions reproduced, fix verified, runbook handed over.
+5. **Access revoked at handover** — keys rotated, invites removed.
+
+## Contact
+
+Open an issue on the portfolio repo, or reach us through the channels listed on this profile. Tell us what broke, what it costs you when it breaks, and what "fixed" looks like — we reply with a scoped quote, not a sales call.
